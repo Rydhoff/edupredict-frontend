@@ -104,15 +104,13 @@ const Login = () => {
         </div>
 
         <div className="flex items-center justify-center p-6 sm:p-10">
-          <div className="w-full max-w-md">
-            <div className="mb-8 lg:hidden">
-              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-100 text-primary">
-                <Brain size={26} />
-              </div>
+          <div className="w-full max-w-lg">
+            <div className="mb-2 flex items-center justify-center gap-3 lg:hidden">
+              <img src={logo} alt="EduPredict" className="h-14" />
               <h1 className="text-2xl font-bold text-slate-950">EduPredict Math</h1>
             </div>
 
-            <div>
+            <div className="text-center">
               <h2 className="text-3xl font-bold text-slate-950">Welcome back</h2>
               <p className="mt-2 text-sm text-slate-500">
                 Login to continue your learning journey.
